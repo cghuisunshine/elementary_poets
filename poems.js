@@ -116,6 +116,12 @@ const rawPoems = `
 `;
 // Optional illustrations, keyed by the exact poem title. Omit entries for text-only poems.
 const poemImages = {
+ '登鹳雀楼': {
+  src: 'dengguangquelou.png',
+  alt: '《登鹳雀楼》四格诗意图：夕阳依山落下，黄河奔流入海，诗人登楼远望，更上一层楼看见辽阔山河。',
+  width: 1536,
+  height: 1024
+ },
  '梅花': {
   src: 'meihua.png',
   alt: '《梅花》四格诗意图：墙角梅枝迎寒绽放，花朵映着白雪，诗人闻到梅花的暗香。',
