@@ -116,6 +116,78 @@ const rawPoems = `
 `;
 // Optional illustrations, keyed by the exact poem title. Omit entries for text-only poems.
 const poemImages = {
+ '小儿垂钓': {
+  src: 'images/xiaoerchuidiao.png',
+  alt: '《小儿垂钓》四格诗意图：蓬头小儿在水边学钓鱼，侧坐草丛之间，向问路的行人遥遥招手，怕惊动鱼儿而不出声。',
+  width: 1536,
+  height: 1024
+ },
+ '望庐山瀑布': {
+  src: 'images/wanglushanpubu.png',
+  alt: '《望庐山瀑布》四格诗意图：阳光照着香炉峰升起紫烟，远处瀑布如白练悬挂，飞流直下，仿佛银河从天而降。',
+  width: 1536,
+  height: 1024
+ },
+ '江雪': {
+  src: 'images/jiangxue.png',
+  alt: '《江雪》四格诗意图：群山不见飞鸟，雪径没有人迹，披蓑戴笠的老翁坐在孤舟上，独自在寒江风雪中垂钓。',
+  width: 1536,
+  height: 1024
+ },
+ '夜宿山寺': {
+  src: 'images/yesushansi.png',
+  alt: '《夜宿山寺》四格诗意图：山寺高楼耸入云天，诗人伸手仿佛能摘星辰，不敢高声说话，唯恐惊动天上的人。',
+  width: 1536,
+  height: 1024
+ },
+ '敕勒歌': {
+  src: 'images/chilege.png',
+  alt: '《敕勒歌》四格诗意图：阴山脚下铺展敕勒川，天空像穹庐笼罩四野，苍天与草原辽阔无边，风吹草低露出牛羊。',
+  width: 1536,
+  height: 1024
+ },
+ '村居': {
+  src: 'images/cunju.png',
+  alt: '《村居》四格诗意图：早春草长莺飞，杨柳轻拂堤岸，儿童放学早早归来，趁着东风放飞纸鸢。',
+  width: 1536,
+  height: 1024
+ },
+ '咏柳': {
+  src: 'images/yongliu.png',
+  alt: '《咏柳》四格诗意图：高高的柳树如碧玉妆成，柳条像绿丝带垂下，细叶精巧，仿佛由二月春风裁出。',
+  width: 1536,
+  height: 1024
+ },
+ '赋得古原草送别（节选）': {
+  src: 'images/guyuancao.png',
+  alt: '《赋得古原草送别》四格诗意图：原野青草繁茂，一年中枯萎又繁荣，野火烧不尽地下草根，春风吹来新草再生。',
+  width: 1536,
+  height: 1024
+ },
+ '晓出净慈寺送林子方': {
+  src: 'images/xiaochujingcisi.png',
+  alt: '《晓出净慈寺送林子方》四格诗意图：六月西湖风光明媚，诗人与友人赏景，碧绿荷叶连到天边，阳光下荷花格外鲜红。',
+  width: 1536,
+  height: 1024
+ },
+ '绝句（两个黄鹂鸣翠柳）': {
+  src: 'images/jueju-huangli.png',
+  alt: '《绝句》四格诗意图：两只黄鹂在翠柳间鸣叫，一行白鹭飞上青天，窗中映入西岭积雪，门外停泊远行东吴的船只。',
+  width: 1536,
+  height: 1024
+ },
+ '悯农·其一': {
+  src: 'images/minnong-qiyi.png',
+  alt: '《悯农·其一》四格诗意图：春天播下一粒粟，秋天收获万颗粮，四处田地都被耕种，农夫却仍遭受饥饿。',
+  width: 1536,
+  height: 1024
+ },
+ '舟夜书所见': {
+  src: 'images/zhouyeshusuojian.png',
+  alt: '《舟夜书所见》四格诗意图：漆黑江面亮着渔灯，孤光仿佛一点萤火，微风吹起细浪，灯光散作满河星点。',
+  width: 1536,
+  height: 1024
+ },
  '登鹳雀楼': {
   src: 'dengguangquelou.png',
   alt: '《登鹳雀楼》四格诗意图：夕阳依山落下，黄河奔流入海，诗人登楼远望，更上一层楼看见辽阔山河。',
